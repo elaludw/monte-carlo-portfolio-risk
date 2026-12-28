@@ -1,6 +1,3 @@
-# monte-carlo-portfolio-risk
-Monte Carlo simulation in Python to estimate and backtest the risk of a stock, bond and gold portfolio.
-
 # Monte Carlo Portfolio Risk
 *Simulating and backtesting the risk of a stock, bond and gold portfolio in Python*
 
